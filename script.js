@@ -693,10 +693,8 @@ function initializeScene(THREE, RoomEnvironment, images) {
   innerProfile.unshift(new THREE.Vector2(.1, 12));
   innerProfile.push(new THREE.Vector2(.1, 586));
   const bottlePivot = new THREE.Group();
-  const rollGroup = new THREE.Group();
   const axisGroup = new THREE.Group();
-  bottlePivot.add(rollGroup);
-  rollGroup.add(axisGroup);
+  bottlePivot.add(axisGroup);
   axisGroup.rotation.z = -Math.PI / 2;
   scene.add(bottlePivot);
 
@@ -1009,7 +1007,8 @@ function initializeScene(THREE, RoomEnvironment, images) {
     const yawProgress = smoothstep(2.25, 3, sectionPosition);
     bottlePivot.rotation.y = .7 * yawProgress;
     bottlePivot.rotation.z = -.087 * (1 - smoothstep(0, .9, sectionPosition));
-    rollGroup.rotation.set(0, .55 + sectionPosition * Math.PI, 0);
+    const rollSettle = smoothstep(2.25, 3, sectionPosition) * Math.PI;
+    axisGroup.rotation.y = .55 + sectionPosition * Math.PI + rollSettle;
     shadow.visible = bottlePivot.visible;
     const shadowCenter = screenToWorld(centerX + 10 * frame.scale, centerY + .95 * 90 * scale);
     shadow.position.set(shadowCenter.x, shadowCenter.y, -1097);
