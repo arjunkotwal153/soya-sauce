@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#14120b">
+    <meta name="description" content="Small-batch hot sauce with a slow build and a bright finish. Meet Helio & Co.">
+    <title>Helio &amp; Co. — Solar Hot Sauce</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <canvas id="stage" aria-hidden="true"></canvas>
+    <main id="page">
+      <section class="panel hero" id="home" aria-label="Helio and Company hot sauce">
+        <div class="front-layer">
+          <a class="brand ui-color" href="#home" aria-label="Helio and Company home">HELIO&amp;CO</a>
+          <nav class="navigation" aria-label="Main navigation">
+            <a class="nav-link ui-color" href="#shop">SHOP NOW</a>
+            <a class="nav-link ui-color" href="#story">OUR STORY</a>
+            <a class="nav-link ui-color" href="#find-us">FIND US</a>
+            <a class="nav-link ui-color" href="#story">BLOG</a>
+          </nav>
+          <button class="pill cart ui-color" type="button" aria-label="Open shopping cart">CART <span aria-hidden="true">· 0</span></button>
+          <button class="word-hit" type="button" aria-label="Switch between Solar and Flare flavours"></button>
+          <a class="pill order hero-order ui-color" href="#shop">ORDER NOW <span aria-hidden="true">↗</span></a>
+          <h1 class="sr-only" id="accessible-flavor-heading">SOLAR hot sauce</h1>
+          <p class="sr-only" id="accessible-hero-copy">Bright heat. Deep flavour. Solar is our signature hot sauce, crafted for people who like things a little hotter.</p>
+          <span class="sr-only" aria-live="polite" id="flavour-announcement">Solar hot sauce</span>
+        </div>
+      </section>
+      <section class="panel" id="shop" aria-label="Slow burn">
+        <div class="front-layer">
+          <h2 class="solid slow">SLOW</h2>
+          <h2 class="solid burn">BURN</h2>
+          <a class="pill order section-one-order" href="#story">ORDER NOW <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <section class="panel" id="story" aria-label="Made in small batches">
+        <div class="front-layer"></div>
+      </section>
+      <section class="panel" id="find-us" aria-label="Real ingredients and lasting heat">
+        <div class="front-layer">
+          <h2 class="solid all-good">ALL GOOD</h2>
+          <h2 class="solid heat">HEAT</h2>
+          <a class="pill order section-three-order" href="#home">ORDER NOW <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <div class="loading-veil" aria-hidden="true"></div>
+    <p class="webgl-fallback" id="render-status" role="status" hidden></p>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
+  <title id="title">Helio &amp; Co. Solar Hot Sauce</title>
+  <desc id="description">A dimensional glass hot sauce bottle floats above a warm, dark stage with animated orbiting peppercorns.</desc>
+  <defs>
+    <radialGradient id="backdrop" cx="70%" cy="42%" r="80%">
+      <stop offset="0" stop-color="#292316"/>
+      <stop offset="1" stop-color="#14120b"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff5c9" stop-opacity=".76"/>
+      <stop offset=".13" stop-color="#f8a432" stop-opacity=".48"/>
+      <stop offset=".48" stop-color="#f06414" stop-opacity=".94"/>
+      <stop offset=".82" stop-color="#b0400e" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffeab0" stop-opacity=".68"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop stop-color="#fff" stop-opacity=".78"/>
+      <stop offset=".38" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset=".7" stop-color="#fff" stop-opacity=".02"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".62"/>
+    </linearGradient>
+    <linearGradient id="wax" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f44142"/>
+      <stop offset=".52" stop-color="#a50f17"/>
+      <stop offset="1" stop-color="#5a1015"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="480" rx="28" fill="url(#backdrop)"/>
+  <path d="M0 400 Q320 350 630 414 T1200 380 V480 H0Z" fill="#e6c254" opacity=".035"/>
+  <ellipse cx="716" cy="324" rx="360" ry="25" fill="#000" opacity=".58" filter="url(#shadow)"/>
+  <g fill="none" stroke="#e6c254" opacity=".2">
+    <ellipse cx="720" cy="230" rx="390" ry="110" transform="rotate(-12 720 230)"/>
+    <ellipse cx="720" cy="230" rx="300" ry="82" transform="rotate(14 720 230)"/>
+  </g>
+  <g>
+    <circle cx="1020" cy="114" r="8" fill="#e6c254" filter="url(#glow)">
+      <animate attributeName="cy" values="114;132;114" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="378" cy="328" r="6" fill="#e6c254" opacity=".8">
+      <animate attributeName="cx" values="378;405;378" dur="4.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="904" cy="358" r="5" fill="#eeede8" opacity=".7">
+      <animate attributeName="cy" values="358;340;358" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="rotate(-4 720 230)">
+    <animateTransform attributeName="transform" type="rotate" values="-4 720 230;-1 720 230;-4 720 230" dur="6s" repeatCount="indefinite"/>
+    <path d="M355 169 Q355 149 382 149 H862 Q893 149 908 178 L946 194 H1020 Q1040 194 1040 214 V250 Q1040 270 1020 270 H946 L908 286 Q893 315 862 315 H382 Q355 315 355 295Z" fill="url(#glass)" stroke="#fff4cc" stroke-opacity=".72" stroke-width="3"/>
+    <path d="M355 169 Q355 149 382 149 H862 Q893 149 908 178 L946 194 H1020 Q1040 194 1040 214 V250 Q1040 270 1020 270 H946 L908 286 Q893 315 862 315 H382 Q355 315 355 295Z" fill="url(#shine)" opacity=".55"/>
+    <path d="M946 194 H1020 Q1040 194 1040 214 V250 Q1040 270 1020 270 H946Z" fill="url(#wax)" stroke="#ef8480" stroke-opacity=".7" stroke-width="2"/>
+    <path d="M962 200 V263 M974 198 V267 M986 197 V267 M998 197 V267 M1010 197 V267" stroke="#ffb5a5" stroke-opacity=".32" stroke-width="2"/>
+    <rect x="530" y="177" width="235" height="110" rx="7" fill="#14120b" stroke="#e6c254" stroke-width="2"/>
+    <text x="647" y="205" text-anchor="middle" fill="#e6c254" font-family="Georgia,serif" font-size="15" letter-spacing="4">HELIO &amp; CO.</text>
+    <text x="647" y="247" text-anchor="middle" fill="#e6c254" font-family="Impact,sans-serif" font-size="37" letter-spacing="2">SOLAR</text>
+    <text x="647" y="270" text-anchor="middle" fill="#e6c254" font-family="Georgia,serif" font-size="9" letter-spacing="2">SMALL BATCH · HOT SAUCE</text>
+    <path d="M389 162 Q388 231 389 300" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M850 160 Q879 166 895 190" fill="none" stroke="#fff" stroke-opacity=".48" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(82 92)">
+    <text x="0" y="0" fill="#e6c254" font-family="Impact,sans-serif" font-size="25" letter-spacing="2">A LITTLE SUN.</text>
+    <text x="0" y="43" fill="#eeede8" font-family="Georgia,serif" font-size="18">A slower, brighter kind of heat.</text>
+    <path d="M0 64 H188" stroke="#e6c254" stroke-opacity=".55"/>
+    <text x="0" y="98" fill="#8790b0" font-family="Arial,sans-serif" font-size="11" letter-spacing="3">SMALL BATCH · BIG FLAVOUR</text>
+  </g>
+  <g transform="translate(1050 376)" fill="none" stroke="#e6c254" stroke-width="2" opacity=".7">
+    <path d="M0 -21 L5 -6 L20 0 L5 5 L0 21 L-5 5 L-20 0 L-5 -6Z"/>
+    <circle r="29" stroke-dasharray="2 7"/>
+  </g>
+</svg>
